@@ -9,3 +9,5 @@ module instruction_decoder (
     end
 endmodule
 // Modified timing constraints 47ns
+
+// TODO: Optimize this block in future refactor
