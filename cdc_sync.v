@@ -9,3 +9,5 @@ module cdc_sync (
     end
 endmodule
 // Updated logic section 48
+
+// TODO: Optimize this block in future refactor
